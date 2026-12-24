@@ -1,0 +1,27 @@
+{
+  "corte": "2026-12-23",
+  "conteo": {
+    "total": 2393478,
+    "puno": 58140,
+    "puno_BAJA DE OFICIO": 29891,
+    "puno_BAJA DEFINITIVA": 571,
+    "puno_ACTIVO": 24313,
+    "habilitados_puno": 23393,
+    "puno_SUSPENSION TEMPORAL": 2147,
+    "puno_BAJA PROV. POR OFICI": 1049,
+    "puno_BAJA MULT.INSCR. Y O": 57,
+    "puno_BAJA PROVISIONAL": 99,
+    "puno_ANULACION - ERROR SU": 11,
+    "puno_PENDIENTE DE INI. DE": 2
+  },
+  "mediana": {
+    "1": 4.609423632000016,
+    "2": 2.3497895880000215,
+    "4": 1.2639349769999626
+  },
+  "aceleracion": {
+    "1": 1.0,
+    "2": 1.961632503412035,
+    "4": 3.646883515274499
+  }
+}

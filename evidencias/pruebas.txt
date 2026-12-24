@@ -1,0 +1,24 @@
+test_agregar_producto (test_killa.Pruebas.test_agregar_producto) ... ok
+test_cantidad_invalida (test_killa.Pruebas.test_cantidad_invalida) ... ok
+test_cdr_archivada (test_killa.Pruebas.test_cdr_archivada) ... ok
+test_cdr_otra_factura (test_killa.Pruebas.test_cdr_otra_factura) ... ok
+test_clave_reusada_con_cambios (test_killa.Pruebas.test_clave_reusada_con_cambios) ... ok
+test_concurrencia (test_killa.Pruebas.test_concurrencia) ... ok
+test_consulta_universidad (test_killa.Pruebas.test_consulta_universidad) ... ok
+test_csv (test_killa.Pruebas.test_csv) ... ok
+test_duplicado (test_killa.Pruebas.test_duplicado) ... ok
+test_error_soap (test_killa.Pruebas.test_error_soap) ... ok
+test_igv (test_killa.Pruebas.test_igv) ... ok
+test_origen_externo (test_killa.Pruebas.test_origen_externo) ... ok
+test_padron_inactivo (test_killa.Pruebas.test_padron_inactivo) ... ok
+test_reintento_sin_duplicar (test_killa.Pruebas.test_reintento_sin_duplicar) ... ok
+test_reposicion (test_killa.Pruebas.test_reposicion) ... ok
+test_ruc_invalido (test_killa.Pruebas.test_ruc_invalido) ... ok
+test_stock_insuficiente_revierte_todo (test_killa.Pruebas.test_stock_insuficiente_revierte_todo) ... ok
+test_ticket_interno (test_killa.Pruebas.test_ticket_interno) ... ok
+test_zip_y_firma (test_killa.Pruebas.test_zip_y_firma) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.065s
+
+OK
