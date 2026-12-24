@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es-PE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Killa POS · Ventas y facturación</title>
+    <link rel="stylesheet" href="/static/app.css" />
+    <link rel="icon" href="/static/killa.svg" />
+    <script src="/static/lucide.min.js" defer></script>
+    <script src="/static/app.js" defer></script>
+    <script src="/static/consulta.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell">
+        <strong class="logo"
+          ><img src="/static/killa.svg" alt="" />Killa<span>POS</span></strong
+        >
+        <nav id="nav"></nav>
+        <button
+          class="mode"
+          onclick="vista(4)"
+          title="Ver facturas y comprobar la conexión con SUNAT"
+        >
+          SUNAT Beta
+        </button>
+        <button class="help" aria-label="Ayuda" onclick="ayuda()">
+          <i data-lucide="circle-help"></i>
+        </button>
+      </div>
+    </header>
+    <main class="shell" id="main">Preparando la caja…</main>
+    <dialog id="modal" aria-labelledby="mtitle"></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
