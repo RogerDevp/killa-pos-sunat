@@ -6,3 +6,4 @@ medicion/
 *.pem
 *.key
 .env
+Graficos/figuras/

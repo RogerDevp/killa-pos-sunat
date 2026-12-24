@@ -1,0 +1,82 @@
+[
+  {
+    "caso": "una",
+    "ruc": "20145496170",
+    "respuesta": {
+      "condicion": "HABIDO",
+      "estado": "ACTIVO",
+      "nombre": "UNIVERSIDAD NACIONAL DEL ALTIPLANO PUNO",
+      "ruc": "20145496170",
+      "ubigeo": "210101"
+    }
+  },
+  {
+    "caso": "unj",
+    "ruc": "20448261272",
+    "respuesta": {
+      "condicion": "HABIDO",
+      "estado": "ACTIVO",
+      "nombre": "UNIVERSIDAD NACIONAL DE JULIACA",
+      "ruc": "20448261272",
+      "ubigeo": "211101"
+    }
+  },
+  {
+    "caso": "muni",
+    "ruc": "20146247084",
+    "respuesta": {
+      "condicion": "HABIDO",
+      "estado": "ACTIVO",
+      "nombre": "MUNICIPALIDAD PROVINCIAL DE PUNO",
+      "ruc": "20146247084",
+      "ubigeo": "210101"
+    }
+  },
+  {
+    "caso": "gore",
+    "ruc": "20406325815",
+    "respuesta": {
+      "condicion": "HABIDO",
+      "estado": "ACTIVO",
+      "nombre": "GOBIERNO REGIONAL PUNO",
+      "ruc": "20406325815",
+      "ubigeo": "210101"
+    }
+  },
+  {
+    "caso": "bcp",
+    "ruc": "20100047218",
+    "respuesta": {
+      "condicion": "HABIDO",
+      "estado": "ACTIVO",
+      "nombre": "BANCO DE CREDITO DEL PERU",
+      "ruc": "20100047218",
+      "ubigeo": "150114"
+    }
+  },
+  {
+    "caso": "bn",
+    "ruc": "20100030595",
+    "respuesta": {
+      "condicion": "HABIDO",
+      "estado": "ACTIVO",
+      "nombre": "BANCO DE LA NACION",
+      "ruc": "20100030595",
+      "ubigeo": "150130"
+    }
+  },
+  {
+    "caso": "digito",
+    "ruc": "20145496171",
+    "respuesta": {
+      "error": "Se requiere un RUC válido de 11 dígitos que empiece con 20."
+    }
+  },
+  {
+    "caso": "ausente",
+    "ruc": "20999999990",
+    "respuesta": {
+      "error": "El RUC no figura en el corte local. Comprueba el número o actualiza el padrón."
+    }
+  }
+]
