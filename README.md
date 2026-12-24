@@ -120,4 +120,4 @@ Ejemplo de cuerpo para registrar una factura sin transmitirla a SUNAT.
 
 ## Figuras del informe
 
-Con Cairo instalado, ejecuta `python -m pip install CairoSVG==2.9.1` en tu entorno y luego `python Graficos/generar.py`. Las figuras se guardarán en Graficos/figuras. Los tiempos proceden del índice nacional y se conservan en evidencias. Las capturas de los ejemplos oficiales de boleta y factura se acreditan en las páginas 10 y 11 del informe.
+Con Cairo instalado, ejecuta `python -m pip install CairoSVG==2.9.1` en tu entorno y luego `python Graficos/generar.py`. Las figuras se guardarán en Graficos/figuras. Los tiempos proceden del índice nacional y se conservan en evidencias.
